@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image slider</title>
+    <link rel="stylesheet" href="slide.css">
+</head>
+<body>
+  <section class="container">
+    <div class="slider">
+        <div class="slides">
+            <!-- Add as many images as you want -->
+             <img src="img1.jpg" class="slide active" alt="">
+             <img src="img2.jpg" class="slide" alt="">
+             <img src="img3.jpg" class="slide" alt="">
+             <img src="img4.jpg" class="slide" alt="">
+        </div>
+        <!-- Navigation buttons -->
+         <button class="prev" onclick="prevSlide()">&lt;</button>
+         <button class="next" onclick="nextSlide()">&gt;</button>
+    </div>
+  </section>
+
+  <script src="slide.js"></script>
+</body>
+</html>

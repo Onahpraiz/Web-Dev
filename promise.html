@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>fetching data</title>
+  </head>
+  <body>
+    <div>
+      <img src="" alt="" id="img"/>
+      <p id="title"></p>
+      <span id="price"></span>
+      <p id="cati"></p>
+      <span id="rating"></span>
+    </div>
+
+    <script>
+        fetch('https://fakestoreapi.com/products/1')
+        .then((res)=> res.json())
+        .then((data)=>{
+            console.log(data)
+            let img = document.getElementById('img');
+            let title = document.getElementById('title');
+            let price = document.getElementById('price');
+            let cati = document.getElementById('cati');
+            let rating = document.getElementById('rating');
+
+            img.src = data.image;
+            title.innerHTML = `<b>title:</b> ${data.title}`;
+            price.innerHTML = `<b>price:</b> ${data.price}`;
+            
+        })
+    </script>
+  </body>
+</html>

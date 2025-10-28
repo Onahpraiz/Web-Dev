@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Switch</title>
+  </head>
+  <body>
+    <h1 class="hedin"></h1>
+    <button onclick="switchst()">click month</button>
+
+    <script>
+      let hedin = document.querySelector(".hedin");
+
+      function switchst() {
+        let monthofyear = "January";
+        switch (monthofyear) {
+          case "January":
+            hedin.innerHTML = "we are in january";
+            break;
+          case "Febuary":
+            hedin.innerHTML = "we are in febuary";
+            break;
+          case "March":
+            hedin.innerHTML = "we are in march";
+            break;
+
+          default:
+            hedin.innerHTML = "you are wrong";
+        }
+      }
+    </script>
+  </body>
+</html>

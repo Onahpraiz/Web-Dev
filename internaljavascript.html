@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Internal javascript</title>
+  </head>
+  <body>
+    <h1 id="hedi">hello world</h1>
+    <button onclick="changeStyle()">Click here</button>
+
+    <h2 id="hed2"></h2>
+    <button onclick="cali(5,6)">Answer</button>
+    <button onclick="checkCondition()">Check</button>
+
+    <script>
+      let hedi = document.getElementById("hedi");
+      let hed2 = document.getElementById("hed2");
+
+      function changeStyle() {
+        hedi.style.cssText = "color:yellow;background-color:black;";
+        hedi.innerHTML = "wooooooooooow!!";
+      }
+      //calculation
+      //parameters and arguements
+      function cali(x, y) {
+        let z = x + y;
+        hed2.innerHTML = z;
+      }
+      //conditions
+      function checkCondition() {
+        if (hedi.innerHTML == "hello world") {
+          hedi.innerHTML = "yes that's correct";
+        } else if (hedi.innerHTML == "hello") {
+          hedi.innerHTML = "just hello";
+        } else {
+          hedi.innerHTML = "no that's wrong";
+        }
+      }
+    </script>
+  </body>
+</html>

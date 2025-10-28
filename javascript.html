@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=, initial-scale=1.0" />
+    <title>javascript</title>
+  </head>
+  <body>
+    <!-- inline method(javascript) -->
+    <h1 id="jav">WAGWAN</h1>
+    <button onclick="document.getElementById('jav').innerHTML='HELLO'">
+      change content
+    </button>
+    <button onclick="document.getElementById('jav').style.color='blue'">
+      change color
+    </button>
+    <button
+      onclick="document.getElementById('jav').style.cssText='color:black; background-color:red; font-size:20px'"
+    >
+      change bg color $ font size
+    </button>
+    <!-- changing attb of html element -->
+    <img src="lblank.jpg" alt="" width="100px" height="100px" id="image" />
+    <button onclick="document.getElementById('image').src='pen.jpg'">
+      change image
+    </button>
+    <button onclick="document.getElementById('image').src='lblank.jpg'">
+      change image back
+    </button>
+  </body>
+</html>
